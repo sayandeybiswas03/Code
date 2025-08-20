@@ -1,0 +1,8 @@
+<p style="text-align: center; padding-top: 25px;">Displaying Currently Operational Flights</p>
+
+<div *ngIf="!exception">
+        <div *ngFor="let i of flightList" class="alert alert-success">
+            {{i.flightId}}.
+            {{i.flightName}}
+        </div>
+    </div>

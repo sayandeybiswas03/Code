@@ -1,0 +1,9 @@
+<p style="text-align: center; padding-top: 25px;">Displaying Current Passengers</p>
+
+<div *ngIf="!exception">
+        <div *ngFor="let i of passengerList" class="alert alert-success">
+            {{i.passengerId}}.
+            {{i.passengerName}}
+            {{i.passengerAge}}
+        </div>
+    </div>

@@ -1,0 +1,11 @@
+package com.tcs.flightproblem.exception.service;
+
+public class NoPassengersFoundException extends FlightProblemServiceException{
+
+	/**
+	 * 
+	 */
+	private static final long serialVersionUID = 1L;
+	
+	
+}
